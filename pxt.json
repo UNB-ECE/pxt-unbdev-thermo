@@ -1,0 +1,29 @@
+{
+    "name": "unbdev-thermo",
+    "version": "0.1.0",
+    "description": "IR Thermo 3 Click (MLX90632) blocks for UNBdev.board",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "unbdev-board": "github:UNB-ECE/pxt-unbdev-board#v0.3.0"
+    },
+    "files": [
+        "irthermo3.ts",
+        "docs/irthermo3.md",
+        "docs/reference/irthermo3/create.md",
+        "docs/reference/irthermo3/object-temperature.md",
+        "docs/reference/irthermo3/ambient-temperature.md",
+        "docs/reference/irthermo3/set-measurement-mode.md",
+        "docs/reference/irthermo3/last-error.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "supportedTargets": [
+        "microbit"
+    ],
+    "disablesVariants": [
+        "mbdal"
+    ]
+}
