@@ -1,11 +1,11 @@
 {
     "name": "unbdev-thermo",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "IR Thermo 3 Click (MLX90632) blocks for UNBdev.board",
     "license": "MIT",
     "dependencies": {
         "core": "*",
-        "unbdev-board": "github:UNB-ECE/pxt-unbdev-board#v0.3.0"
+        "unbdev-board": "github:unb-ece/pxt-unbdev-board#v0.3.0"
     },
     "files": [
         "irthermo3.ts",

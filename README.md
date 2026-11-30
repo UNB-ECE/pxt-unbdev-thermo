@@ -17,7 +17,7 @@ Add `https://github.com/UNB-ECE/pxt-unbdev-thermo` in the MakeCode Extensions
 dialog. The package declares:
 
 ```json
-"unbdev-board": "github:UNB-ECE/pxt-unbdev-board#v0.3.0"
+"unbdev-board": "github:unb-ece/pxt-unbdev-board#v0.3.0"
 ```
 
 ## Blocks
