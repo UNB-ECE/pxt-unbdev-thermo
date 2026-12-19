@@ -5,7 +5,7 @@
     "license": "MIT",
     "dependencies": {
         "core": "*",
-        "unbdev-board": "github:unb-ece/pxt-unbdev-board#v0.3.0"
+        "unbdev-board": "github:unb-ece/pxt-unbdev-board#v0.5.2"
     },
     "files": [
         "irthermo3.ts",
